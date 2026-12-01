@@ -31,7 +31,7 @@ Overall score: **3.3 / 10**
 Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Dangerous-Workflow** (-1/10) — no workflows found
+- **Token-Permissions** (-1/10) — No tokens found
 - **Code-Review** (0/10) — Found 1/29 approved changesets -- score normalized to 0
 
 ## Source
@@ -52,12 +52,31 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 1 | 0 | 0 | 3 |
-| 90d | 2026-09-01 | 0 | 0 | 1 | 0 | 0 | 5 |
-| last180d | 2026-06-03 | 0 | 1 | 4 | 0 | 0 | 51 |
-| 360d | 2025-12-05 | 0 | 5 | 4 | 0 | 0 | 128 |
-| last720d | 2024-12-10 | 0 | 11 | 5 | 0 | 0 | 171 |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-02 | 0 | 0 | 1 | 0 | 0 | 3 |
+| 90d | 2026-09-02 | 0 | 0 | 1 | 0 | 0 | 5 |
+| last180d | 2026-06-04 | 0 | 1 | 4 | 0 | 0 | 51 |
+| 360d | 2025-12-06 | 0 | 5 | 4 | 0 | 0 | 128 |
+| last720d | 2024-12-11 | 0 | 11 | 5 | 0 | 0 | 171 |
+
+## Distribution status
+
+Reported by **250** distros on [repology.org](https://repology.org/project/ant). **52** are ✅ on the latest upstream release, **136** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.10.18` | ✅ latest |
+| Debian 14 | `1.10.18` | ✅ latest |
+| Debian 13 | `1.10.15` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.10.15` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.10.14` | ⚠️ outdated |
+| Arch | `1.10.18` | ✅ latest |
+| Homebrew | `1.10.18` | ✅ latest |
+| Fedora rawhide | `1.10.15` | ⚠️ outdated |
+| Nix unstable | `1.10.18` | ✅ latest |
+| Void | `1.10.13` | ⚠️ outdated |
+| Alpine edge | `1.10.18` | ✅ latest |
+| openSUSE Tumbleweed | `1.10.18` | ✅ latest |
 
 ## Improve this data
 
@@ -68,4 +87,4 @@ Install metadata for ant lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:29:40Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T15:51:13Z._

@@ -31,7 +31,7 @@ x install ant
 评分最低的几项:
 
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Dangerous-Workflow** (-1/10) — no workflows found
+- **Token-Permissions** (-1/10) — No tokens found
 - **Code-Review** (0/10) — Found 1/29 approved changesets -- score normalized to 0
 
 ## 源代码
@@ -52,12 +52,31 @@ x install ant
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 1 | 0 | 0 | 3 |
-| 90d | 2026-09-01 | 0 | 0 | 1 | 0 | 0 | 5 |
-| last180d | 2026-06-03 | 0 | 1 | 4 | 0 | 0 | 51 |
-| 360d | 2025-12-05 | 0 | 5 | 4 | 0 | 0 | 128 |
-| last720d | 2024-12-10 | 0 | 11 | 5 | 0 | 0 | 171 |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-02 | 0 | 0 | 1 | 0 | 0 | 3 |
+| 90d | 2026-09-02 | 0 | 0 | 1 | 0 | 0 | 5 |
+| last180d | 2026-06-04 | 0 | 1 | 4 | 0 | 0 | 51 |
+| 360d | 2025-12-06 | 0 | 5 | 4 | 0 | 0 | 128 |
+| last720d | 2024-12-11 | 0 | 11 | 5 | 0 | 0 | 171 |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/ant) 上共有 **250** 个发行版报告此项目。**52** 个 ✅ 已是最新上游版本，**136** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `1.10.18` | ✅ latest |
+| Debian 14 | `1.10.18` | ✅ latest |
+| Debian 13 | `1.10.15` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.10.15` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.10.14` | ⚠️ outdated |
+| Arch | `1.10.18` | ✅ latest |
+| Homebrew | `1.10.18` | ✅ latest |
+| Fedora rawhide | `1.10.15` | ⚠️ outdated |
+| Nix unstable | `1.10.18` | ✅ latest |
+| Void | `1.10.13` | ⚠️ outdated |
+| Alpine edge | `1.10.18` | ✅ latest |
+| openSUSE Tumbleweed | `1.10.18` | ✅ latest |
 
 ## 改进这些数据
 
@@ -68,4 +87,4 @@ ant 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T08:29:42Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T15:51:14Z._
