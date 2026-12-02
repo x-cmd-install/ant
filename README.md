@@ -52,16 +52,16 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-02 | 0 | 0 | 1 | 0 | 0 | 3 |
-| 90d | 2026-09-02 | 0 | 0 | 1 | 0 | 0 | 5 |
-| last180d | 2026-06-04 | 0 | 1 | 4 | 0 | 0 | 51 |
-| 360d | 2025-12-06 | 0 | 5 | 4 | 0 | 0 | 128 |
-| last720d | 2024-12-11 | 0 | 11 | 5 | 0 | 0 | 171 |
+| 30d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-03 | 0 | 0 | 1 | 0 | 0 | 3 |
+| 90d | 2026-09-03 | 0 | 0 | 1 | 0 | 0 | 5 |
+| last180d | 2026-06-05 | 0 | 1 | 4 | 0 | 0 | 51 |
+| 360d | 2025-12-07 | 0 | 5 | 4 | 0 | 0 | 128 |
+| last720d | 2024-12-12 | 0 | 11 | 5 | 0 | 0 | 171 |
 
 ## Distribution status
 
-Reported by **250** distros on [repology.org](https://repology.org/project/ant). **52** are ✅ on the latest upstream release, **136** are ⚠️ on an older version.
+Reported by **249** distros on [repology.org](https://repology.org/project/ant). **52** are ✅ on the latest upstream release, **135** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -87,4 +87,4 @@ Install metadata for ant lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T15:51:13Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T21:22:51Z._
