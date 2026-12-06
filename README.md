@@ -46,18 +46,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 80 · **Open PRs**: 20 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 15184
+- **Releases**: 0 · **Merged PRs**: 80 · **Open PRs**: 21 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 15184
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-06 | 0 | 0 | 1 | 0 | 0 | 3 |
-| 90d | 2026-09-06 | 0 | 0 | 1 | 0 | 0 | 5 |
-| last180d | 2026-06-08 | 0 | 1 | 4 | 0 | 0 | 51 |
-| 360d | 2025-12-10 | 0 | 5 | 4 | 0 | 0 | 128 |
-| last720d | 2024-12-15 | 0 | 10 | 5 | 0 | 0 | 171 |
+| 30d | 2026-11-06 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 0 | 0 | 2 | 0 | 0 | 1 |
+| 90d | 2026-09-07 | 0 | 0 | 2 | 0 | 0 | 5 |
+| last180d | 2026-06-09 | 0 | 1 | 5 | 0 | 0 | 51 |
+| 360d | 2025-12-11 | 0 | 5 | 5 | 0 | 0 | 128 |
+| last720d | 2024-12-16 | 0 | 10 | 6 | 0 | 0 | 171 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for ant lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:26:19Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:12:46Z._
