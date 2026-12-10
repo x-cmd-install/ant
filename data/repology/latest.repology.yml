@@ -1,21 +1,86 @@
-- repo: kali_rolling
-  subrepo: main
+- repo: openeuler_20_03_lts_sp3
   srcname: ant
-  binnames:
-    - ant
-    - ant-optional
-    - ant-doc
+  visiblename: ant
+  version: 1.10.8
+  origversion: 1.10.8-4.oe1
+  status: outdated
+  summary: A Java-based build tool
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: openeuler_20_03_lts_sp4
+  srcname: ant
+  visiblename: ant
+  version: 1.10.8
+  origversion: 1.10.8-5.oe2003sp4
+  status: outdated
+  summary: A Java-based build tool
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: opensuse_leap_15_6
+  subrepo: updates/sle
+  srcname: ant
+  visiblename: ant
+  version: 1.10.14
+  origversion: 1.10.14-150200.4.25.1
+  status: outdated
+  summary: Java-based build tool
+  licenses:
+    - Apache-2.0
+  categories:
+    - Development/Tools/Building
+  vulnerable: true
+- repo: artix
+  subrepo: world
+  srcname: ant
+  binname: ant-doc
+  visiblename: ant-doc
+  version: 1.10.18
+  origversion: 1.10.18-1
+  status: newest
+  summary: Apache Ant build tool documentation
+  licenses:
+    - Apache-2.0
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: ant
+  binname: ant-doc
+  visiblename: ant-doc
+  version: 1.10.18
+  origversion: 1.10.18-1
+  status: newest
+  summary: Apache Ant build tool documentation
+  licenses:
+    - Apache-2.0
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: ant
+  binname: ant
   visiblename: ant
   version: 1.10.18
   origversion: 1.10.18-1
   status: newest
+  summary: Java based build tool
+  licenses:
+    - Apache-2.0
+- repo: kaos
+  subrepo: main
+  srcname: apache-ant
+  binname: apache-ant
+  visiblename: apache-ant
+  version: 1.10.18
+  origversion: 1.10.18-1
+  status: newest
+  summary: A java-based build tool.
   maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - doko@debian.org
-    - ebourg@apache.org
-    - james.page@canonical.com
-  categories:
-    - java
+    - demm@kaosx.us
+  licenses:
+    - APACHE
 - repo: aerynos
   srcname: ant
   visiblename: ant
@@ -25,18 +90,6 @@
   summary: Java library and command-line tool for building software
   licenses:
     - Apache-2.0
-- repo: aur
-  srcname: ant-git
-  binname: ant-git
-  visiblename: ant-git
-  version: 1.10.8alpha
-  origversion: 1.10.8alpha-1
-  status: rolling
-  summary: Java based build tool
-  maintainers:
-    - thrymgjol@aur
-  licenses:
-    - Apache
 - repo: aur
   srcname: ant-git
   binname: ant-git-doc
@@ -49,28 +102,6 @@
     - thrymgjol@aur
   licenses:
     - Apache
-- repo: artix
-  subrepo: world
-  srcname: ant
-  binname: ant-doc
-  visiblename: ant-doc
-  version: 1.10.18
-  origversion: 1.10.18-1
-  status: newest
-  summary: Apache Ant build tool documentation
-  licenses:
-    - Apache-2.0
-- repo: artix
-  subrepo: world
-  srcname: ant
-  binname: ant
-  visiblename: ant
-  version: 1.10.18
-  origversion: 1.10.18-1
-  status: newest
-  summary: Java based build tool
-  licenses:
-    - Apache-2.0
 - repo: alpine_3_24
   subrepo: community
   srcname: apache-ant
@@ -168,6 +199,29 @@
   summary: Java based build tool
   licenses:
     - Apache-2.0
+- repo: aur
+  srcname: ant-git
+  binname: ant-git
+  visiblename: ant-git
+  version: 1.10.8alpha
+  origversion: 1.10.8alpha-1
+  status: rolling
+  summary: Java based build tool
+  maintainers:
+    - thrymgjol@aur
+  licenses:
+    - Apache
+- repo: artix
+  subrepo: world
+  srcname: ant
+  binname: ant
+  visiblename: ant
+  version: 1.10.18
+  origversion: 1.10.18-1
+  status: newest
+  summary: Java based build tool
+  licenses:
+    - Apache-2.0
 - repo: chocolatey
   binname: ant
   visiblename: Apache Ant
@@ -202,13 +256,6 @@
     - james.page@canonical.com
   categories:
     - misc
-- repo: homebrew
-  srcname: ant
-  visiblename: ant
-  version: 1.10.18
-  origversion: null
-  status: newest
-  summary: Java build tool
 - repo: debian_14
   subrepo: forky/main
   srcname: ant
@@ -288,6 +335,24 @@
     - Apache-2.0
   categories:
     - dev-java
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: ant
+  binname: ant
+  visiblename: ant
+  version: 1.10.18
+  origversion: 1.10.18-1
+  status: newest
+  summary: Java based build tool
+  licenses:
+    - Apache-2.0
+- repo: homebrew
+  srcname: ant
+  visiblename: ant
+  version: 1.10.18
+  origversion: null
+  status: newest
+  summary: Java build tool
 - repo: homebrew
   srcname: ant
   visiblename: ant
@@ -295,19 +360,24 @@
   origversion: null
   status: rolling
   summary: Java build tool
-- repo: kaos
+- repo: kali_rolling
   subrepo: main
-  srcname: apache-ant
-  binname: apache-ant
-  visiblename: apache-ant
+  srcname: ant
+  binnames:
+    - ant
+    - ant-optional
+    - ant-doc
+  visiblename: ant
   version: 1.10.18
-  origversion: 1.10.18-1
+  origversion: 1.10.18-2
   status: newest
-  summary: A java-based build tool.
   maintainers:
-    - demm@kaosx.us
-  licenses:
-    - APACHE
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - doko@debian.org
+    - ebourg@apache.org
+    - james.page@canonical.com
+  categories:
+    - java
 - repo: liguros_develop
   srcname: dev-java/ant
   visiblename: dev-java/ant
@@ -346,39 +416,6 @@
 - repo: manjaro_testing
   subrepo: extra
   srcname: ant
-  binname: ant
-  visiblename: ant
-  version: 1.10.18
-  origversion: 1.10.18-1
-  status: newest
-  summary: Java based build tool
-  licenses:
-    - Apache-2.0
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: ant
-  binname: ant-doc
-  visiblename: ant-doc
-  version: 1.10.18
-  origversion: 1.10.18-1
-  status: newest
-  summary: Apache Ant build tool documentation
-  licenses:
-    - Apache-2.0
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: ant
-  binname: ant
-  visiblename: ant
-  version: 1.10.18
-  origversion: 1.10.18-1
-  status: newest
-  summary: Java based build tool
-  licenses:
-    - Apache-2.0
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: ant
   binname: ant-doc
   visiblename: ant-doc
   version: 1.10.18
@@ -399,6 +436,7 @@
     - infinidoge@inx.moe
     - chayleaf-nix@pavluk.org
     - tomodachi94@protonmail.com
+    - beneritter@gmail.com
     - sean@msgilligan.com
   licenses:
     - Apache-2.0
@@ -414,6 +452,7 @@
     - infinidoge@inx.moe
     - chayleaf-nix@pavluk.org
     - tomodachi94@protonmail.com
+    - beneritter@gmail.com
     - sean@msgilligan.com
   licenses:
     - Apache-2.0
@@ -429,6 +468,7 @@
     - infinidoge@inx.moe
     - chayleaf-nix@pavluk.org
     - tomodachi94@protonmail.com
+    - beneritter@gmail.com
     - sean@msgilligan.com
   licenses:
     - Apache-2.0
@@ -661,6 +701,13 @@
     - james.page@canonical.com
   categories:
     - java
+- repo: pld
+  srcname: ant
+  visiblename: ant
+  version: 1.10.17
+  origversion: 1.10.17-1
+  status: outdated
+  vulnerable: true
 - repo: scoop
   subrepo: main
   binname: ant
@@ -804,71 +851,37 @@
   summary: software tool for automating software build processes
   licenses:
     - Apache License 2.0
-- repo: npackd_stable
-  srcname: org.apache.Ant
-  binname: org.apache.Ant
-  visiblename: Ant
-  version: 1.9.1
-  origversion: null
-  status: legacy
+- repo: opensuse_leap_15_6
+  subrepo: updates/sle
+  srcname: ant
+  visiblename: ant
+  version: 1.10.14
+  origversion: 1.10.14-150200.4.28.1
+  status: outdated
+  summary: Java-based build tool
   licenses:
-    - Apache License 2.0
+    - Apache-2.0
   categories:
-    - Development
+    - Development/Tools/Building
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: powertools
+  srcname: ant
+  visiblename: ant
+  version: 1.10.5
+  origversion: 1.10.5-1.module+el8+2598+06babf2e
+  status: legacy
+  summary: Java build tool
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
   vulnerable: true
 - repo: npackd_stable
   srcname: org.apache.Ant
   binname: org.apache.Ant
   visiblename: Ant
-  version: 1.9.2
-  origversion: null
-  status: legacy
-  licenses:
-    - Apache License 2.0
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.apache.Ant
-  binname: org.apache.Ant
-  visiblename: Ant
-  version: 1.9.3
-  origversion: null
-  status: legacy
-  licenses:
-    - Apache License 2.0
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.apache.Ant
-  binname: org.apache.Ant
-  visiblename: Ant
-  version: 1.9.4
-  origversion: null
-  status: legacy
-  licenses:
-    - Apache License 2.0
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.apache.Ant
-  binname: org.apache.Ant
-  visiblename: Ant
-  version: 1.9.6
-  origversion: null
-  status: legacy
-  licenses:
-    - Apache License 2.0
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.apache.Ant
-  binname: org.apache.Ant
-  visiblename: Ant
-  version: 1.9.7
+  version: 1.10.7
   origversion: null
   status: legacy
   licenses:
@@ -900,17 +913,17 @@
   categories:
     - Development
   vulnerable: true
-- repo: npackd_stable
-  srcname: org.apache.Ant
-  binname: org.apache.Ant
-  visiblename: Ant
-  version: 1.10.3
+- repo: nix_stable_24_05
+  srcname: ant
+  visiblename: ant
+  version: 1.10.15
   origversion: null
-  status: legacy
+  status: outdated
+  summary: A Java-based build tool
+  maintainers:
+    - edolstra+nixpkgs@gmail.com
   licenses:
-    - Apache License 2.0
-  categories:
-    - Development
+    - Apache-2.0
   vulnerable: true
 - repo: npackd_stable
   srcname: org.apache.Ant
@@ -928,7 +941,7 @@
   srcname: org.apache.Ant
   binname: org.apache.Ant
   visiblename: Ant
-  version: 1.10.5
+  version: 1.10.3
   origversion: null
   status: legacy
   licenses:
@@ -936,113 +949,7 @@
   categories:
     - Development
   vulnerable: true
-- repo: npackd_stable
-  srcname: org.apache.Ant
-  binname: org.apache.Ant
-  visiblename: Ant
-  version: 1.10.6
-  origversion: null
-  status: legacy
-  licenses:
-    - Apache License 2.0
-  categories:
-    - Development
-  vulnerable: true
-- repo: pclinuxos
-  srcname: apache-ant
-  visiblename: apache-ant
-  version: 1.10.1
-  origversion: 1.10.1-1pclos2017
-  status: outdated
-  summary: Ant build tool for java j2sdk
-  categories:
-    - Development/Java
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.apache.Ant
-  binname: org.apache.Ant
-  visiblename: Ant
-  version: 1.10.8
-  origversion: null
-  status: legacy
-  licenses:
-    - Apache License 2.0
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.apache.Ant
-  binname: org.apache.Ant
-  visiblename: Ant
-  version: 1.10.9
-  origversion: null
-  status: legacy
-  licenses:
-    - Apache License 2.0
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.apache.Ant
-  binname: org.apache.Ant
-  visiblename: Ant
-  version: 1.10.10
-  origversion: null
-  status: legacy
-  licenses:
-    - Apache License 2.0
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.apache.Ant
-  binname: org.apache.Ant
-  visiblename: Ant
-  version: 1.10.11
-  origversion: null
-  status: legacy
-  licenses:
-    - Apache License 2.0
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.apache.Ant
-  binname: org.apache.Ant
-  visiblename: Ant
-  version: 1.10.12
-  origversion: null
-  status: legacy
-  licenses:
-    - Apache License 2.0
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.apache.Ant
-  binname: org.apache.Ant
-  visiblename: Ant
-  version: 1.10.13
-  origversion: null
-  status: legacy
-  licenses:
-    - Apache License 2.0
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.apache.Ant
-  binname: org.apache.Ant
-  visiblename: Ant
-  version: 1.10.14
-  origversion: null
-  status: outdated
-  licenses:
-    - Apache License 2.0
-  categories:
-    - Development
-  vulnerable: true
-- repo: nix_stable_25_05
+- repo: nix_stable_24_11
   srcname: ant
   visiblename: ant
   version: 1.10.15
@@ -1050,87 +957,10 @@
   status: outdated
   summary: Java-based build tool
   maintainers:
+    - chayleaf-nix@pavluk.org
     - arne.keller@posteo.de
     - infinidoge@inx.moe
-    - chayleaf-nix@pavluk.org
     - tomodachi94@protonmail.com
-    - sean@msgilligan.com
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: openkylin_2_0
-  subrepo: nile/main
-  srcname: ant
-  binnames:
-    - ant
-    - ant-optional
-    - ant-doc
-  visiblename: ant
-  version: 1.10.14
-  origversion: 1.10.14-ok2
-  status: outdated
-  maintainers:
-    - packaging@lists.openkylin.top
-  categories:
-    - java
-  vulnerable: true
-- repo: almalinux_8
-  subrepo: AppStream
-  srcname: ant
-  visiblename: ant
-  version: 1.10.9
-  origversion: 1.10.9-1.module_el8.10.0+3759+f5d3ff2b
-  status: outdated
-  summary: Java build tool
-  maintainers:
-    - packager@almalinux.org
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: openkylin_2_0
-  subrepo: nile-proposed/main
-  srcname: ant
-  binnames:
-    - ant
-    - ant-optional
-    - ant-doc
-  visiblename: ant
-  version: 1.10.14
-  origversion: 1.10.14-ok2
-  status: outdated
-  maintainers:
-    - packaging@lists.openkylin.top
-  categories:
-    - java
-  vulnerable: true
-- repo: centos_7
-  subrepo: os
-  srcname: ant
-  visiblename: ant
-  version: 1.9.4
-  origversion: 1.9.4-2.el7
-  status: outdated
-  summary: Build tool for java
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: nix_stable_25_11
-  srcname: ant
-  visiblename: ant
-  version: 1.10.15
-  origversion: null
-  status: outdated
-  summary: Java-based build tool
-  maintainers:
-    - arne.keller@posteo.de
-    - infinidoge@inx.moe
-    - chayleaf-nix@pavluk.org
-    - tomodachi94@protonmail.com
-    - sean@msgilligan.com
   licenses:
     - Apache-2.0
   vulnerable: true
@@ -1148,17 +978,20 @@
   licenses:
     - Apache-2.0
   vulnerable: true
-- repo: npackd_stable
-  srcname: org.apache.Ant
-  binname: org.apache.Ant
-  visiblename: Ant
-  version: 1.10.7
-  origversion: null
-  status: legacy
+- repo: almalinux_8
+  subrepo: AppStream
+  srcname: ant
+  visiblename: ant
+  version: 1.10.9
+  origversion: 1.10.9-1.module_el8.10.0+3759+f5d3ff2b
+  status: outdated
+  summary: Java build tool
+  maintainers:
+    - packager@almalinux.org
   licenses:
-    - Apache License 2.0
+    - ASL 2.0
   categories:
-    - Development
+    - Unspecified
   vulnerable: true
 - repo: almalinux_9
   subrepo: AppStream
@@ -1287,21 +1120,6 @@
     - jakub@jirutka.cz
   licenses:
     - Apache-2.0
-  vulnerable: true
-- repo: centos_8
-  subrepo: AppStream
-  srcname: ant
-  visiblename: ant
-  version: 1.10.5
-  origversion: 1.10.5-1.module_el8.0.0+47+197dca37
-  status: outdated
-  summary: Java build tool
-  maintainers:
-    - bugs@centos.org
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
   vulnerable: true
 - repo: alt_p11
   srcname: ant
@@ -1500,6 +1318,53 @@
     - ebourg@apache.org
     - james.page@canonical.com
   vulnerable: true
+- repo: pardus_21
+  subrepo: main
+  srcname: ant
+  binnames:
+    - ant
+    - ant-optional
+    - ant-doc
+  visiblename: ant
+  version: 1.10.9
+  origversion: 1.10.9-4
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - doko@debian.org
+    - ebourg@apache.org
+    - james.page@canonical.com
+  categories:
+    - java
+  vulnerable: true
+- repo: centos_7
+  subrepo: os
+  srcname: ant
+  visiblename: ant
+  version: 1.9.4
+  origversion: 1.9.4-2.el7
+  status: outdated
+  summary: Build tool for java
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: centos_8
+  subrepo: AppStream
+  srcname: ant
+  visiblename: ant
+  version: 1.10.5
+  origversion: 1.10.5-1.module_el8.0.0+47+197dca37
+  status: outdated
+  summary: Java build tool
+  maintainers:
+    - bugs@centos.org
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
+  vulnerable: true
 - repo: centos_8
   subrepo: PowerTools
   srcname: ant
@@ -1560,6 +1425,18 @@
   categories:
     - Unspecified
   vulnerable: true
+- repo: npackd_stable
+  srcname: org.apache.Ant
+  binname: org.apache.Ant
+  visiblename: Ant
+  version: 1.10.5
+  origversion: null
+  status: legacy
+  licenses:
+    - Apache License 2.0
+  categories:
+    - Development
+  vulnerable: true
 - repo: centos_stream_9
   subrepo: AppStream
   srcname: ant
@@ -1602,25 +1479,6 @@
     - ASL 2.0
   categories:
     - Unspecified
-  vulnerable: true
-- repo: deepin_25
-  subrepo: main
-  srcname: ant
-  binnames:
-    - ant
-    - ant-optional
-    - ant-doc
-  visiblename: ant
-  version: 1.10.11
-  origversion: 1.10.11-1
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - doko@debian.org
-    - ebourg@apache.org
-    - james.page@canonical.com
-  categories:
-    - java
   vulnerable: true
 - repo: centos_stream_9
   subrepo: AppStream
@@ -1705,6 +1563,43 @@
   categories:
     - Unspecified
   vulnerable: true
+- repo: eurolinux_9
+  subrepo: appstream
+  srcname: ant
+  binnames:
+    - ant
+    - ant-lib
+    - ant-junit
+    - ant-jmf
+    - ant-swing
+    - ant-antlr
+    - ant-apache-bsf
+    - ant-apache-resolver
+    - ant-commons-logging
+    - ant-commons-net
+    - ant-apache-bcel
+    - ant-apache-oro
+    - ant-apache-regexp
+    - ant-apache-xalan2
+    - ant-imageio
+    - ant-javamail
+    - ant-jdepend
+    - ant-jsch
+    - ant-junit5
+    - ant-testutil
+    - ant-xz
+    - ant-manual
+    - ant-javadoc
+  visiblename: ant
+  version: 1.10.9
+  origversion: 1.10.9-7.el9
+  status: outdated
+  summary: Java build tool
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
+  vulnerable: true
 - repo: centos_stream_9
   subrepo: AppStream
   srcname: ant
@@ -1743,6 +1638,25 @@
     - ASL 2.0
   categories:
     - Unspecified
+  vulnerable: true
+- repo: debian_12_backports
+  subrepo: bookworm-backports/main
+  srcname: ant
+  binnames:
+    - ant
+    - ant-optional
+    - ant-doc
+  visiblename: ant
+  version: 1.10.15
+  origversion: 1.10.15-1~bpo12+1
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - doko@debian.org
+    - ebourg@apache.org
+    - james.page@canonical.com
+  categories:
+    - misc
   vulnerable: true
 - repo: centos_stream_9
   subrepo: AppStream
@@ -1928,6 +1842,18 @@
   licenses:
     - Apache-2.0
   vulnerable: true
+- repo: npackd_stable
+  srcname: org.apache.Ant
+  binname: org.apache.Ant
+  visiblename: Ant
+  version: 1.10.6
+  origversion: null
+  status: legacy
+  licenses:
+    - Apache License 2.0
+  categories:
+    - Development
+  vulnerable: true
 - repo: debian_11
   subrepo: bullseye/main
   srcname: ant
@@ -1966,24 +1892,15 @@
   categories:
     - java
   vulnerable: true
-- repo: debian_12_backports
-  subrepo: bookworm-backports/main
-  srcname: ant
-  binnames:
-    - ant
-    - ant-optional
-    - ant-doc
-  visiblename: ant
-  version: 1.10.15
-  origversion: 1.10.15-1~bpo12+1
+- repo: gobolinux
+  srcname: Apache-Ant
+  visiblename: Apache-Ant
+  version: 1.10.0
+  origversion: null
   status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - doko@debian.org
-    - ebourg@apache.org
-    - james.page@canonical.com
-  categories:
-    - misc
+  summary: A Java based build tool
+  licenses:
+    - Other License(s), see package
   vulnerable: true
 - repo: debian_13
   subrepo: trixie/main
@@ -2005,6 +1922,25 @@
     - java
   vulnerable: true
 - repo: deepin_23
+  subrepo: main
+  srcname: ant
+  binnames:
+    - ant
+    - ant-optional
+    - ant-doc
+  visiblename: ant
+  version: 1.10.11
+  origversion: 1.10.11-1
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - doko@debian.org
+    - ebourg@apache.org
+    - james.page@canonical.com
+  categories:
+    - java
+  vulnerable: true
+- repo: deepin_25
   subrepo: main
   srcname: ant
   binnames:
@@ -2068,56 +2004,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: eurolinux_8
-  subrepo: powertools
-  srcname: ant
-  visiblename: ant
-  version: 1.10.5
-  origversion: 1.10.5-1.module+el8+2598+06babf2e
-  status: legacy
-  summary: Java build tool
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_9
-  subrepo: appstream
-  srcname: ant
-  binnames:
-    - ant
-    - ant-lib
-    - ant-junit
-    - ant-jmf
-    - ant-swing
-    - ant-antlr
-    - ant-apache-bsf
-    - ant-apache-resolver
-    - ant-commons-logging
-    - ant-commons-net
-    - ant-apache-bcel
-    - ant-apache-oro
-    - ant-apache-regexp
-    - ant-apache-xalan2
-    - ant-imageio
-    - ant-javamail
-    - ant-jdepend
-    - ant-jsch
-    - ant-junit5
-    - ant-testutil
-    - ant-xz
-    - ant-manual
-    - ant-javadoc
-  visiblename: ant
-  version: 1.10.9
-  origversion: 1.10.9-7.el9
-  status: outdated
-  summary: Java build tool
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
 - repo: eurolinux_9
   subrepo: baseos
   srcname: ant
@@ -2168,14 +2054,18 @@
   categories:
     - dev-java
   vulnerable: true
-- repo: gnuguix
-  srcname: ant
-  binname: ant
-  visiblename: ant
+- repo: freebsd
+  srcname: devel/apache-ant
+  binname: apache-ant
+  visiblename: devel/apache-ant
   version: 1.10.17
-  origversion: null
+  origversion: 1.10.17_1
   status: outdated
-  summary: Build tool for Java
+  summary: Java- and XML-based build tool, conceptually similar to make
+  maintainers:
+    - java@freebsd.org
+  categories:
+    - devel
   vulnerable: true
 - repo: fedora_40
   subrepo: release
@@ -2432,43 +2322,14 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: opensuse_leap_15_5
-  subrepo: updates/sle
-  srcname: ant
-  visiblename: ant
+- repo: haikuports_master
+  srcname: dev-java/ant_core
+  visiblename: dev-java/ant_core
   version: 1.10.13
-  origversion: 1.10.13-150200.4.15.2
-  status: legacy
-  summary: Java-based build tool
-  licenses:
-    - Apache-2.0
-  categories:
-    - Development/Tools/Building
-  vulnerable: true
-- repo: freebsd
-  srcname: devel/apache-ant
-  binname: apache-ant
-  visiblename: devel/apache-ant
-  version: 1.10.17
-  origversion: 1.10.17_1
+  origversion: null
   status: outdated
-  summary: Java- and XML-based build tool, conceptually similar to make
-  maintainers:
-    - java@freebsd.org
   categories:
-    - devel
-  vulnerable: true
-- repo: ibmi
-  srcname: ant
-  visiblename: ant
-  version: 1.10.10
-  origversion: 1.10.10-1
-  status: outdated
-  summary: Apache Ant
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
+    - dev-java
   vulnerable: true
 - repo: gnuguix
   srcname: ant
@@ -2480,9 +2341,18 @@
   summary: Build tool for Java
   vulnerable: true
 - repo: gnuguix
-  srcname: ant-apache-bcel
-  binname: ant-apache-bcel
-  visiblename: ant-apache-bcel
+  srcname: ant
+  binname: ant
+  visiblename: ant
+  version: 1.10.17
+  origversion: null
+  status: outdated
+  summary: Build tool for Java
+  vulnerable: true
+- repo: gnuguix
+  srcname: ant
+  binname: ant
+  visiblename: ant
   version: 1.10.17
   origversion: null
   status: outdated
@@ -2497,26 +2367,26 @@
   status: outdated
   summary: Build tool for Java
   vulnerable: true
-- repo: gnuguix
-  srcname: ant
-  binname: ant
-  visiblename: ant
-  version: 1.10.17
-  origversion: null
-  status: outdated
-  summary: Build tool for Java
-  vulnerable: true
 - repo: npackd_stable
   srcname: org.apache.Ant
   binname: org.apache.Ant
   visiblename: Ant
-  version: "1.9"
+  version: 1.10.14
   origversion: null
-  status: legacy
+  status: outdated
   licenses:
     - Apache License 2.0
   categories:
     - Development
+  vulnerable: true
+- repo: gnuguix
+  srcname: ant-apache-bcel
+  binname: ant-apache-bcel
+  visiblename: ant-apache-bcel
+  version: 1.10.17
+  origversion: null
+  status: outdated
+  summary: Build tool for Java
   vulnerable: true
 - repo: gnuguix
   srcname: ant
@@ -2527,24 +2397,17 @@
   status: legacy
   summary: Build tool for Java
   vulnerable: true
-- repo: gobolinux
-  srcname: Apache-Ant
-  visiblename: Apache-Ant
-  version: 1.10.0
-  origversion: null
+- repo: ibmi
+  srcname: ant
+  visiblename: ant
+  version: 1.10.10
+  origversion: 1.10.10-1
   status: outdated
-  summary: A Java based build tool
+  summary: Apache Ant
   licenses:
-    - Other License(s), see package
-  vulnerable: true
-- repo: haikuports_master
-  srcname: dev-java/ant_core
-  visiblename: dev-java/ant_core
-  version: 1.10.13
-  origversion: null
-  status: outdated
+    - Apache-2.0
   categories:
-    - dev-java
+    - Unspecified
   vulnerable: true
 - repo: liguros_stable
   srcname: dev-java/ant
@@ -2664,19 +2527,7 @@
   categories:
     - Development/Java
   vulnerable: true
-- repo: nix_stable_24_05
-  srcname: ant
-  visiblename: ant
-  version: 1.10.15
-  origversion: null
-  status: outdated
-  summary: A Java-based build tool
-  maintainers:
-    - edolstra+nixpkgs@gmail.com
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: nix_stable_24_11
+- repo: nix_stable_25_05
   srcname: ant
   visiblename: ant
   version: 1.10.15
@@ -2684,10 +2535,27 @@
   status: outdated
   summary: Java-based build tool
   maintainers:
-    - chayleaf-nix@pavluk.org
     - arne.keller@posteo.de
     - infinidoge@inx.moe
+    - chayleaf-nix@pavluk.org
     - tomodachi94@protonmail.com
+    - sean@msgilligan.com
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: nix_stable_25_11
+  srcname: ant
+  visiblename: ant
+  version: 1.10.15
+  origversion: null
+  status: outdated
+  summary: Java-based build tool
+  maintainers:
+    - arne.keller@posteo.de
+    - infinidoge@inx.moe
+    - chayleaf-nix@pavluk.org
+    - tomodachi94@protonmail.com
+    - sean@msgilligan.com
   licenses:
     - Apache-2.0
   vulnerable: true
@@ -2727,55 +2595,161 @@
   categories:
     - Development
   vulnerable: true
-- repo: openeuler_20_03_lts_sp3
-  srcname: ant
-  visiblename: ant
-  version: 1.10.8
-  origversion: 1.10.8-4.oe1
-  status: outdated
-  summary: A Java-based build tool
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: openeuler_20_03_lts_sp4
-  srcname: ant
-  visiblename: ant
-  version: 1.10.8
-  origversion: 1.10.8-5.oe2003sp4
-  status: outdated
-  summary: A Java-based build tool
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: opensuse_leap_15_5
-  subrepo: updates/sle
-  srcname: ant-antlr
-  visiblename: ant-antlr
-  version: 1.10.13
-  origversion: 1.10.13-150200.4.15.2
+- repo: npackd_stable
+  srcname: org.apache.Ant
+  binname: org.apache.Ant
+  visiblename: Ant
+  version: "1.9"
+  origversion: null
   status: legacy
-  summary: Antlr Task for ant
   licenses:
-    - Apache-2.0
+    - Apache License 2.0
   categories:
-    - Development/Tools/Building
+    - Development
   vulnerable: true
-- repo: opensuse_leap_15_5
-  subrepo: updates/sle
-  srcname: ant-junit
-  visiblename: ant-junit
-  version: 1.10.13
-  origversion: 1.10.13-150200.4.15.2
+- repo: npackd_stable
+  srcname: org.apache.Ant
+  binname: org.apache.Ant
+  visiblename: Ant
+  version: 1.9.1
+  origversion: null
   status: legacy
-  summary: Optional junit tasks for ant
   licenses:
-    - Apache-2.0
+    - Apache License 2.0
   categories:
-    - Development/Tools/Building
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.apache.Ant
+  binname: org.apache.Ant
+  visiblename: Ant
+  version: 1.9.2
+  origversion: null
+  status: legacy
+  licenses:
+    - Apache License 2.0
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.apache.Ant
+  binname: org.apache.Ant
+  visiblename: Ant
+  version: 1.9.3
+  origversion: null
+  status: legacy
+  licenses:
+    - Apache License 2.0
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.apache.Ant
+  binname: org.apache.Ant
+  visiblename: Ant
+  version: 1.9.4
+  origversion: null
+  status: legacy
+  licenses:
+    - Apache License 2.0
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.apache.Ant
+  binname: org.apache.Ant
+  visiblename: Ant
+  version: 1.9.6
+  origversion: null
+  status: legacy
+  licenses:
+    - Apache License 2.0
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.apache.Ant
+  binname: org.apache.Ant
+  visiblename: Ant
+  version: 1.9.7
+  origversion: null
+  status: legacy
+  licenses:
+    - Apache License 2.0
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.apache.Ant
+  binname: org.apache.Ant
+  visiblename: Ant
+  version: 1.10.8
+  origversion: null
+  status: legacy
+  licenses:
+    - Apache License 2.0
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.apache.Ant
+  binname: org.apache.Ant
+  visiblename: Ant
+  version: 1.10.9
+  origversion: null
+  status: legacy
+  licenses:
+    - Apache License 2.0
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.apache.Ant
+  binname: org.apache.Ant
+  visiblename: Ant
+  version: 1.10.10
+  origversion: null
+  status: legacy
+  licenses:
+    - Apache License 2.0
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.apache.Ant
+  binname: org.apache.Ant
+  visiblename: Ant
+  version: 1.10.11
+  origversion: null
+  status: legacy
+  licenses:
+    - Apache License 2.0
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.apache.Ant
+  binname: org.apache.Ant
+  visiblename: Ant
+  version: 1.10.12
+  origversion: null
+  status: legacy
+  licenses:
+    - Apache License 2.0
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.apache.Ant
+  binname: org.apache.Ant
+  visiblename: Ant
+  version: 1.10.13
+  origversion: null
+  status: legacy
+  licenses:
+    - Apache License 2.0
+  categories:
+    - Development
   vulnerable: true
 - repo: openeuler_22_03_lts_sp3
   srcname: ant
@@ -3021,6 +2995,38 @@
   categories:
     - java
   vulnerable: true
+- repo: openkylin_2_0
+  subrepo: nile/main
+  srcname: ant
+  binnames:
+    - ant
+    - ant-optional
+    - ant-doc
+  visiblename: ant
+  version: 1.10.14
+  origversion: 1.10.14-ok2
+  status: outdated
+  maintainers:
+    - packaging@lists.openkylin.top
+  categories:
+    - java
+  vulnerable: true
+- repo: openkylin_2_0
+  subrepo: nile-proposed/main
+  srcname: ant
+  binnames:
+    - ant
+    - ant-optional
+    - ant-doc
+  visiblename: ant
+  version: 1.10.14
+  origversion: 1.10.14-ok2
+  status: outdated
+  maintainers:
+    - packaging@lists.openkylin.top
+  categories:
+    - java
+  vulnerable: true
 - repo: openkylin_3_0
   subrepo: huanghe/main
   srcname: ant
@@ -3094,22 +3100,20 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: openmandriva_rolling
-  subrepo: main/release
+- repo: opensuse_leap_15_5
+  subrepo: updates/sle
   srcname: ant
   visiblename: ant
-  version: 1.10.5
-  origversion: 1.10.5-5
-  status: legacy
-  summary: Build tool for java
-  maintainers:
-    - nobodydead@gmail.com
+  version: 1.10.14
+  origversion: 1.10.14-150200.4.28.1
+  status: outdated
+  summary: Java-based build tool
   licenses:
-    - ASL 2.0
+    - Apache-2.0
   categories:
-    - Unspecified
+    - Development/Tools/Building
   vulnerable: true
-- repo: openmandriva_cooker
+- repo: openmandriva_rolling
   subrepo: main/release
   srcname: ant
   visiblename: ant
@@ -3178,6 +3182,45 @@
   vulnerable: true
 - repo: opensuse_leap_15_5
   subrepo: updates/sle
+  srcname: ant
+  visiblename: ant
+  version: 1.10.13
+  origversion: 1.10.13-150200.4.15.2
+  status: legacy
+  summary: Java-based build tool
+  licenses:
+    - Apache-2.0
+  categories:
+    - Development/Tools/Building
+  vulnerable: true
+- repo: opensuse_leap_15_5
+  subrepo: updates/sle
+  srcname: ant-antlr
+  visiblename: ant-antlr
+  version: 1.10.13
+  origversion: 1.10.13-150200.4.15.2
+  status: legacy
+  summary: Antlr Task for ant
+  licenses:
+    - Apache-2.0
+  categories:
+    - Development/Tools/Building
+  vulnerable: true
+- repo: opensuse_leap_15_5
+  subrepo: updates/sle
+  srcname: ant-junit
+  visiblename: ant-junit
+  version: 1.10.13
+  origversion: 1.10.13-150200.4.15.2
+  status: legacy
+  summary: Optional junit tasks for ant
+  licenses:
+    - Apache-2.0
+  categories:
+    - Development/Tools/Building
+  vulnerable: true
+- repo: opensuse_leap_15_5
+  subrepo: updates/sle
   srcname: ant-junit5
   visiblename: ant-junit5
   version: 1.10.13
@@ -3230,19 +3273,6 @@
   vulnerable: true
 - repo: opensuse_leap_15_5
   subrepo: updates/sle
-  srcname: ant
-  visiblename: ant
-  version: 1.10.14
-  origversion: 1.10.14-150200.4.28.1
-  status: outdated
-  summary: Java-based build tool
-  licenses:
-    - Apache-2.0
-  categories:
-    - Development/Tools/Building
-  vulnerable: true
-- repo: opensuse_leap_15_5
-  subrepo: updates/sle
   srcname: ant-antlr
   visiblename: ant-antlr
   version: 1.10.14
@@ -3451,32 +3481,6 @@
   vulnerable: true
 - repo: opensuse_leap_15_6
   subrepo: updates/sle
-  srcname: ant
-  visiblename: ant
-  version: 1.10.14
-  origversion: 1.10.14-150200.4.25.1
-  status: outdated
-  summary: Java-based build tool
-  licenses:
-    - Apache-2.0
-  categories:
-    - Development/Tools/Building
-  vulnerable: true
-- repo: opensuse_leap_15_6
-  subrepo: updates/sle
-  srcname: ant
-  visiblename: ant
-  version: 1.10.14
-  origversion: 1.10.14-150200.4.28.1
-  status: outdated
-  summary: Java-based build tool
-  licenses:
-    - Apache-2.0
-  categories:
-    - Development/Tools/Building
-  vulnerable: true
-- repo: opensuse_leap_15_6
-  subrepo: updates/sle
   srcname: ant-antlr
   visiblename: ant-antlr
   version: 1.10.14
@@ -3553,16 +3557,46 @@
   categories:
     - Development/Tools/Building
   vulnerable: true
-- repo: pardus_21
-  subrepo: main
+- repo: rocky_8
+  subrepo: AppStream
+  srcname: ant
+  visiblename: ant
+  version: 1.10.9
+  origversion: 1.10.9-1.module+el8.10.0+1711+d357f861
+  status: outdated
+  summary: Java build tool
+  maintainers:
+    - infrastructure@rockylinux.org
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: rocky_8
+  subrepo: PowerTools
+  srcname: ant
+  visiblename: ant
+  version: 1.10.5
+  origversion: 1.10.5-1.module+el8.10.0+2003+8aeac9cb
+  status: legacy
+  summary: Java build tool
+  maintainers:
+    - releng@rockylinux.org
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: parrot
+  subrepo: parrot/main
   srcname: ant
   binnames:
     - ant
     - ant-optional
     - ant-doc
   visiblename: ant
-  version: 1.10.9
-  origversion: 1.10.9-4
+  version: 1.10.15
+  origversion: 1.10.15-1
   status: outdated
   maintainers:
     - pkg-java-maintainers@lists.alioth.debian.org
@@ -3591,25 +3625,6 @@
   categories:
     - java
   vulnerable: true
-- repo: parrot
-  subrepo: parrot/main
-  srcname: ant
-  binnames:
-    - ant
-    - ant-optional
-    - ant-doc
-  visiblename: ant
-  version: 1.10.15
-  origversion: 1.10.15-1
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - doko@debian.org
-    - ebourg@apache.org
-    - james.page@canonical.com
-  categories:
-    - java
-  vulnerable: true
 - repo: pclinuxos
   srcname: ant
   visiblename: ant
@@ -3619,6 +3634,16 @@
   summary: Ant build tool for java
   maintainers:
     - neverstopdreaming@gmail.com
+  categories:
+    - Development/Java
+  vulnerable: true
+- repo: pclinuxos
+  srcname: apache-ant
+  visiblename: apache-ant
+  version: 1.10.1
+  origversion: 1.10.1-1pclos2017
+  status: outdated
+  summary: Ant build tool for java j2sdk
   categories:
     - Development/Java
   vulnerable: true
@@ -3713,13 +3738,6 @@
   categories:
     - devel
   vulnerable: true
-- repo: pld
-  srcname: ant
-  visiblename: ant
-  version: 1.10.17
-  origversion: 1.10.17-1
-  status: outdated
-  vulnerable: true
 - repo: pureos_byzantium
   subrepo: byzantium/main
   srcname: ant
@@ -3797,36 +3815,6 @@
     - java
   vulnerable: true
 - repo: rocky_8
-  subrepo: AppStream
-  srcname: ant
-  visiblename: ant
-  version: 1.10.9
-  origversion: 1.10.9-1.module+el8.10.0+1711+d357f861
-  status: outdated
-  summary: Java build tool
-  maintainers:
-    - infrastructure@rockylinux.org
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: rocky_8
-  subrepo: PowerTools
-  srcname: ant
-  visiblename: ant
-  version: 1.10.5
-  origversion: 1.10.5-1.module+el8.10.0+2003+8aeac9cb
-  status: legacy
-  summary: Java build tool
-  maintainers:
-    - releng@rockylinux.org
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: rocky_8
   subrepo: PowerTools
   srcname: ant
   visiblename: ant
@@ -3840,6 +3828,20 @@
     - ASL 2.0
   categories:
     - Unspecified
+  vulnerable: true
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: apache-ant
+  binname: apache-ant
+  visiblename: apache-ant
+  version: 1.10.13
+  origversion: 1.10.13_2
+  status: outdated
+  summary: Java library and command-line tool that help building software
+  maintainers:
+    - gottox@voidlinux.org
+  licenses:
+    - Apache-2.0
   vulnerable: true
 - repo: rocky_9
   subrepo: AppStream
@@ -4230,20 +4232,6 @@
     - james.page@canonical.com
   categories:
     - universe/java
-  vulnerable: true
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: apache-ant
-  binname: apache-ant
-  visiblename: apache-ant
-  version: 1.10.13
-  origversion: 1.10.13_2
-  status: outdated
-  summary: Java library and command-line tool that help building software
-  maintainers:
-    - gottox@voidlinux.org
-  licenses:
-    - Apache-2.0
   vulnerable: true
 - repo: void_x86_64
   subrepo: x86_64
