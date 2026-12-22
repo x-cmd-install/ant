@@ -14,13 +14,13 @@ x install ant
 
 ## Code insight
 
-Total: **250,185** lines of code across **2136** files in the top 5 languages.
+Total: **250,156** lines of code across **2136** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Java | 147,988 | 111,041 | 30,211 | 1338 |
 | Html | 49,285 | 3,731 | 3,235 | 231 |
-| Xml | 42,215 | 9,444 | 4,949 | 519 |
+| Xml | 42,186 | 9,444 | 4,949 | 519 |
 | XSL | 9,216 | 1,676 | 909 | 39 |
 | Batch | 629 | 82 | 158 | 9 |
 
@@ -38,7 +38,7 @@ Lowest-scoring checks:
 
 - **Upstream**: <https://github.com/apache/ant>
 - **Homepage**: <https://ant.apache.org/>
-- **License**: NOASSERTION
+- **License**: Apache-2.0
 
 ## Popularity
 
@@ -46,18 +46,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 81 · **Open PRs**: 20 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 15189
+- **Releases**: 0 · **Merged PRs**: 81 · **Open PRs**: 20 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 15192
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 1 | 0 | 0 | 4 |
-| last60d | 2026-10-22 | 0 | 1 | 1 | 0 | 0 | 7 |
-| 90d | 2026-09-22 | 0 | 1 | 1 | 0 | 0 | 9 |
-| last180d | 2026-06-24 | 0 | 2 | 4 | 0 | 0 | 53 |
-| 360d | 2025-12-26 | 0 | 6 | 4 | 0 | 0 | 133 |
-| last720d | 2024-12-31 | 0 | 11 | 5 | 0 | 0 | 176 |
+| 30d | 2026-11-22 | 0 | 0 | 1 | 0 | 0 | 7 |
+| last60d | 2026-10-23 | 0 | 1 | 1 | 0 | 0 | 10 |
+| 90d | 2026-09-23 | 0 | 1 | 1 | 0 | 0 | 12 |
+| last180d | 2026-06-25 | 0 | 2 | 4 | 0 | 0 | 56 |
+| 360d | 2025-12-27 | 0 | 6 | 4 | 0 | 0 | 136 |
+| last720d | 2025-01-01 | 0 | 11 | 5 | 0 | 0 | 179 |
 
 ## Distribution status
 
@@ -87,4 +87,4 @@ Install metadata for ant lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:14:45Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:31:00Z._
