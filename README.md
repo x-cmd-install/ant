@@ -46,37 +46,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 81 · **Open PRs**: 20 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 15192
+- **Releases**: 0 · **Merged PRs**: 81 · **Open PRs**: 21 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 15192
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 1 | 0 | 0 | 7 |
-| last60d | 2026-10-23 | 0 | 1 | 1 | 0 | 0 | 10 |
-| 90d | 2026-09-23 | 0 | 1 | 1 | 0 | 0 | 12 |
-| last180d | 2026-06-25 | 0 | 2 | 4 | 0 | 0 | 56 |
-| 360d | 2025-12-27 | 0 | 6 | 4 | 0 | 0 | 136 |
-| last720d | 2025-01-01 | 0 | 11 | 5 | 0 | 0 | 179 |
-
-## Distribution status
-
-Reported by **248** distros on [repology.org](https://repology.org/project/ant). **54** are ✅ on the latest upstream release, **133** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.10.18` | ✅ latest |
-| Debian 14 | `1.10.18` | ✅ latest |
-| Debian 13 | `1.10.15` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.10.15` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.10.14` | ⚠️ outdated |
-| Arch | `1.10.18` | ✅ latest |
-| Homebrew | `1.10.18` | ✅ latest |
-| Fedora rawhide | `1.10.15` | ⚠️ outdated |
-| Nix unstable | `1.10.18` | ✅ latest |
-| Void | `1.10.13` | ⚠️ outdated |
-| Alpine edge | `1.10.18` | ✅ latest |
-| openSUSE Tumbleweed | `1.10.18` | ✅ latest |
+| 30d | 2026-11-23 | 0 | 0 | 2 | 0 | 0 | 7 |
+| last60d | 2026-10-24 | 0 | 1 | 2 | 0 | 0 | 10 |
+| 90d | 2026-09-24 | 0 | 1 | 2 | 0 | 0 | 12 |
+| last180d | 2026-06-26 | 0 | 2 | 5 | 0 | 0 | 56 |
+| 360d | 2025-12-28 | 0 | 6 | 5 | 0 | 0 | 136 |
+| last720d | 2025-01-02 | 0 | 11 | 6 | 0 | 0 | 178 |
 
 ## Improve this data
 
@@ -87,4 +68,4 @@ Install metadata for ant lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:31:00Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:48:17Z._
