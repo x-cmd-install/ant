@@ -52,31 +52,12 @@ x install ant
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 0 | 6 | 0 | 0 | 8 |
-| last60d | 2026-10-27 | 0 | 1 | 6 | 0 | 0 | 11 |
-| 90d | 2026-09-27 | 0 | 1 | 6 | 0 | 0 | 13 |
-| last180d | 2026-06-29 | 0 | 2 | 8 | 0 | 0 | 57 |
-| 360d | 2025-12-31 | 0 | 6 | 8 | 0 | 0 | 137 |
-| last720d | 2025-01-05 | 0 | 11 | 9 | 0 | 0 | 179 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/ant) 上共有 **249** 个发行版报告此项目。**53** 个 ✅ 已是最新上游版本，**133** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `1.10.18` | ✅ latest |
-| Debian 14 | `1.10.18` | ✅ latest |
-| Debian 13 | `1.10.15` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.10.15` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.10.14` | ⚠️ outdated |
-| Arch | `1.10.18` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
-| Fedora rawhide | `1.10.15` | ⚠️ outdated |
-| Nix unstable | `1.10.18` | ✅ latest |
-| Void | `1.10.13` | ⚠️ outdated |
-| Alpine edge | `1.10.18` | ✅ latest |
-| openSUSE Tumbleweed | `1.10.18` | ✅ latest |
+| 30d | 2026-11-27 | 0 | 0 | 6 | 0 | 0 | 8 |
+| last60d | 2026-10-28 | 0 | 1 | 6 | 0 | 0 | 9 |
+| 90d | 2026-09-28 | 0 | 1 | 6 | 0 | 0 | 13 |
+| last180d | 2026-06-30 | 0 | 2 | 8 | 0 | 0 | 57 |
+| 360d | 2026-01-01 | 0 | 6 | 8 | 0 | 0 | 136 |
+| last720d | 2025-01-06 | 0 | 11 | 9 | 0 | 0 | 179 |
 
 ## 改进这些数据
 
@@ -87,4 +68,4 @@ ant 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261226.yml` · 2026-12-26T05:37:45Z._
+_数据快照: `data/card/261227.yml` · 2026-12-27T05:28:38Z._
