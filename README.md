@@ -14,13 +14,13 @@ x install ant
 
 ## Code insight
 
-Total: **250,156** lines of code across **2136** files in the top 5 languages.
+Total: **250,519** lines of code across **2136** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 147,988 | 111,041 | 30,211 | 1338 |
-| Html | 49,285 | 3,731 | 3,235 | 231 |
-| Xml | 42,186 | 9,444 | 4,949 | 519 |
+| Java | 148,104 | 111,078 | 30,223 | 1338 |
+| Html | 49,338 | 3,731 | 3,242 | 231 |
+| Xml | 42,380 | 9,445 | 4,968 | 519 |
 | XSL | 9,216 | 1,676 | 909 | 39 |
 | Batch | 629 | 82 | 158 | 9 |
 
@@ -42,22 +42,41 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 478 · **Forks**: 463 · **Open issues**: 0 · **Contributors**: 85
+- **Stars**: 479 · **Forks**: 463 · **Open issues**: 0 · **Contributors**: 86
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 81 · **Open PRs**: 24 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 15193
+- **Releases**: 0 · **Merged PRs**: 84 · **Open PRs**: 22 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 15204
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 6 | 0 | 0 | 8 |
-| last60d | 2026-10-28 | 0 | 1 | 6 | 0 | 0 | 9 |
-| 90d | 2026-09-28 | 0 | 1 | 6 | 0 | 0 | 13 |
-| last180d | 2026-06-30 | 0 | 2 | 8 | 0 | 0 | 57 |
-| 360d | 2026-01-01 | 0 | 6 | 8 | 0 | 0 | 136 |
-| last720d | 2025-01-06 | 0 | 11 | 9 | 0 | 0 | 179 |
+| 30d | 2026-11-29 | 0 | 3 | 5 | 0 | 0 | 20 |
+| last60d | 2026-10-30 | 0 | 3 | 5 | 0 | 0 | 21 |
+| 90d | 2026-09-30 | 0 | 4 | 5 | 0 | 0 | 25 |
+| last180d | 2026-07-02 | 0 | 5 | 7 | 0 | 0 | 69 |
+| 360d | 2026-01-03 | 0 | 9 | 7 | 0 | 0 | 148 |
+| last720d | 2025-01-08 | 0 | 14 | 8 | 0 | 0 | 190 |
+
+## Distribution status
+
+Reported by **249** distros on [repology.org](https://repology.org/project/ant). **53** are ✅ on the latest upstream release, **133** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.10.18` | ✅ latest |
+| Debian 14 | `1.10.18` | ✅ latest |
+| Debian 13 | `1.10.15` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.10.15` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.10.14` | ⚠️ outdated |
+| Arch | `1.10.18` | ✅ latest |
+| Homebrew | `HEAD` | 🔄 rolling |
+| Fedora rawhide | `1.10.15` | ⚠️ outdated |
+| Nix unstable | `1.10.18` | ✅ latest |
+| Void | `1.10.13` | ⚠️ outdated |
+| Alpine edge | `1.10.18` | ✅ latest |
+| openSUSE Tumbleweed | `1.10.18` | ✅ latest |
 
 ## Improve this data
 
@@ -68,4 +87,4 @@ Install metadata for ant lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:28:37Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T06:54:58Z._
