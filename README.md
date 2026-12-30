@@ -42,7 +42,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 479 · **Forks**: 463 · **Open issues**: 0 · **Contributors**: 86
+- **Stars**: 479 · **Forks**: 464 · **Open issues**: 0 · **Contributors**: 86
 
 ## Totals (cumulative)
 
@@ -52,31 +52,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 3 | 5 | 0 | 0 | 20 |
-| last60d | 2026-10-30 | 0 | 3 | 5 | 0 | 0 | 21 |
-| 90d | 2026-09-30 | 0 | 4 | 5 | 0 | 0 | 25 |
-| last180d | 2026-07-02 | 0 | 5 | 7 | 0 | 0 | 69 |
-| 360d | 2026-01-03 | 0 | 9 | 7 | 0 | 0 | 148 |
-| last720d | 2025-01-08 | 0 | 14 | 8 | 0 | 0 | 190 |
-
-## Distribution status
-
-Reported by **249** distros on [repology.org](https://repology.org/project/ant). **53** are ✅ on the latest upstream release, **133** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.10.18` | ✅ latest |
-| Debian 14 | `1.10.18` | ✅ latest |
-| Debian 13 | `1.10.15` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.10.15` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.10.14` | ⚠️ outdated |
-| Arch | `1.10.18` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
-| Fedora rawhide | `1.10.15` | ⚠️ outdated |
-| Nix unstable | `1.10.18` | ✅ latest |
-| Void | `1.10.13` | ⚠️ outdated |
-| Alpine edge | `1.10.18` | ✅ latest |
-| openSUSE Tumbleweed | `1.10.18` | ✅ latest |
+| 30d | 2026-11-30 | 0 | 3 | 5 | 0 | 0 | 20 |
+| last60d | 2026-10-31 | 0 | 3 | 5 | 0 | 0 | 21 |
+| 90d | 2026-10-01 | 0 | 4 | 5 | 0 | 0 | 25 |
+| last180d | 2026-07-03 | 0 | 5 | 7 | 0 | 0 | 69 |
+| 360d | 2026-01-04 | 0 | 9 | 7 | 0 | 0 | 148 |
+| last720d | 2025-01-09 | 0 | 14 | 8 | 0 | 0 | 190 |
 
 ## Improve this data
 
@@ -87,4 +68,4 @@ Install metadata for ant lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T06:54:58Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T05:58:38Z._

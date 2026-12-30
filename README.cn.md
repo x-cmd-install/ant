@@ -42,7 +42,7 @@ x install ant
 
 ## 流行度
 
-- **Star**: 479 · **Fork**: 463 · **开放 issue**: 0 · **贡献者**: 86
+- **Star**: 479 · **Fork**: 464 · **开放 issue**: 0 · **贡献者**: 86
 
 ## 累计统计
 
@@ -52,31 +52,12 @@ x install ant
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 3 | 5 | 0 | 0 | 20 |
-| last60d | 2026-10-30 | 0 | 3 | 5 | 0 | 0 | 21 |
-| 90d | 2026-09-30 | 0 | 4 | 5 | 0 | 0 | 25 |
-| last180d | 2026-07-02 | 0 | 5 | 7 | 0 | 0 | 69 |
-| 360d | 2026-01-03 | 0 | 9 | 7 | 0 | 0 | 148 |
-| last720d | 2025-01-08 | 0 | 14 | 8 | 0 | 0 | 190 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/ant) 上共有 **249** 个发行版报告此项目。**53** 个 ✅ 已是最新上游版本，**133** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `1.10.18` | ✅ latest |
-| Debian 14 | `1.10.18` | ✅ latest |
-| Debian 13 | `1.10.15` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.10.15` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.10.14` | ⚠️ outdated |
-| Arch | `1.10.18` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
-| Fedora rawhide | `1.10.15` | ⚠️ outdated |
-| Nix unstable | `1.10.18` | ✅ latest |
-| Void | `1.10.13` | ⚠️ outdated |
-| Alpine edge | `1.10.18` | ✅ latest |
-| openSUSE Tumbleweed | `1.10.18` | ✅ latest |
+| 30d | 2026-11-30 | 0 | 3 | 5 | 0 | 0 | 20 |
+| last60d | 2026-10-31 | 0 | 3 | 5 | 0 | 0 | 21 |
+| 90d | 2026-10-01 | 0 | 4 | 5 | 0 | 0 | 25 |
+| last180d | 2026-07-03 | 0 | 5 | 7 | 0 | 0 | 69 |
+| 360d | 2026-01-04 | 0 | 9 | 7 | 0 | 0 | 148 |
+| last720d | 2025-01-09 | 0 | 14 | 8 | 0 | 0 | 190 |
 
 ## 改进这些数据
 
@@ -87,4 +68,4 @@ ant 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T06:54:59Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T05:58:39Z._
