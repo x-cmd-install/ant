@@ -14,11 +14,11 @@ x install ant
 
 ## Code insight
 
-Total: **250,519** lines of code across **2136** files in the top 5 languages.
+Total: **250,531** lines of code across **2136** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 148,104 | 111,078 | 30,223 | 1338 |
+| Java | 148,116 | 111,080 | 30,226 | 1338 |
 | Html | 49,338 | 3,731 | 3,242 | 231 |
 | Xml | 42,380 | 9,445 | 4,968 | 519 |
 | XSL | 9,216 | 1,676 | 909 | 39 |
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 479 · **Forks**: 464 · **Open issues**: 0 · **Contributors**: 86
+- **Stars**: 479 · **Forks**: 465 · **Open issues**: 0 · **Contributors**: 87
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 84 · **Open PRs**: 22 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 15204
+- **Releases**: 0 · **Merged PRs**: 85 · **Open PRs**: 22 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 15206
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 3 | 5 | 0 | 0 | 20 |
-| last60d | 2026-10-31 | 0 | 3 | 5 | 0 | 0 | 21 |
-| 90d | 2026-10-01 | 0 | 4 | 5 | 0 | 0 | 25 |
-| last180d | 2026-07-03 | 0 | 5 | 7 | 0 | 0 | 69 |
-| 360d | 2026-01-04 | 0 | 9 | 7 | 0 | 0 | 148 |
-| last720d | 2025-01-09 | 0 | 14 | 8 | 0 | 0 | 190 |
+| 30d | 2026-12-01 | 0 | 4 | 5 | 0 | 0 | 22 |
+| last60d | 2026-11-01 | 0 | 4 | 5 | 0 | 0 | 23 |
+| 90d | 2026-10-02 | 0 | 5 | 5 | 0 | 0 | 27 |
+| last180d | 2026-07-04 | 0 | 6 | 7 | 0 | 0 | 71 |
+| 360d | 2026-01-05 | 0 | 10 | 7 | 0 | 0 | 150 |
+| last720d | 2025-01-10 | 0 | 15 | 8 | 0 | 0 | 192 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for ant lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T05:58:38Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T05:59:42Z._
