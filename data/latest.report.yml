@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:30:04Z
+  collectedAt: 2027-01-02T05:51:05Z
 timeline:
   created: 2014-05-28
   lastCommit: 2026-12-30
@@ -36,7 +36,7 @@ language:
 totalBytes: 12697045
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 4
     openPR: 5
@@ -44,7 +44,7 @@ recent:
     openIssue: 0
     commit: 22
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 4
     openPR: 5
@@ -52,7 +52,7 @@ recent:
     openIssue: 0
     commit: 23
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 5
     openPR: 5
@@ -60,7 +60,7 @@ recent:
     openIssue: 0
     commit: 27
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
     mergedPR: 6
     openPR: 7
@@ -68,7 +68,7 @@ recent:
     openIssue: 0
     commit: 71
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
     mergedPR: 10
     openPR: 7
@@ -76,7 +76,7 @@ recent:
     openIssue: 0
     commit: 150
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 0
     mergedPR: 15
     openPR: 8
@@ -92,7 +92,7 @@ total:
   commit: 15206
 ---
 path: /home/runner/.x-repo/github.com/apache/ant
-collectedAt: 2027-01-01T06:30:15Z
+collectedAt: 2027-01-02T05:51:15Z
 loc:
   Java:
     code: 148116
